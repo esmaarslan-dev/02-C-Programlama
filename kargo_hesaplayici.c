@@ -8,7 +8,7 @@ int main(void){
     double ekUcret = 0.0;
     double toplamUcret = 0.0;
 
-    printf("Kargo agirliğini giriniz (kg): ");
+    printf("Kargo agirligini giriniz (kg): ");
     scanf("%lf", &agirlik);
 
     printf("Gidilecek mesafeyi giriniz (km): ");
@@ -31,7 +31,7 @@ int main(void){
 
     printf("\n--- KARGO FATURA DETAYI ---\n");
     printf("Temel Ucret : %.2f TL\n", temelUcret);
-    printf("Ek Ucret    : %2.f TL\n", ekUcret);
+    printf("Ek Ucret    : %.2f TL\n", ekUcret);
     printf("Toplam Tutar: %.2f Tl\n", toplamUcret);
 
     return 0;
